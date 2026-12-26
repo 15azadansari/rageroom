@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070a10">
+
+<!-- ================= PRIMARY SEO ================= -->
+<title>Rage Room — Relieve Anger, Stress &amp; Tension Headache | Type &amp; Let It Go</title>
+<meta name="description" content="Feeling anger, stress, or a tension headache coming on? Vent your anger and stress privately in your secret lair and watch every word disappear slowly. Free, no account, nothing saved. Learn what causes tension headaches, how to relieve stress and anger, and natural tension headache relief.">
+<meta name="keywords" content="anger, stress, anger management, anger relief, release anger, vent anger online, stress relief, relieve stress, how to relieve stress, stress management, stress and anger, emotional stress, tension headache, what is a tension headache, what causes tension headaches, tension headache symptoms, tension headache relief, how to relieve tension headache, how to get rid of a tension headache, how to get rid of tension headaches, how to deal with tension headaches, headache relief, headache causes, why do i have a headache, why did i wake up with a headache, how to get rid of a headache, how to stop a headache, what is a headache, headache behind eyes, headache in back of head, headache on right side of head, headache on left side of head, headache on top of head, tension synonym, another word for tension, what is tension, how to find tension, tension headaches study, tension headaches research news, tension headaches new treatment, secret lair, the secret, private venting, stress relief online">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://example.com/">
+
+<!-- ================= OPEN GRAPH / SOCIAL ================= -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rage Room — Relieve Anger, Stress &amp; Tension Headache | Type &amp; Let It Go">
+<meta property="og:description" content="A private, browser-based release box for anger, stress, and tension. Type it, watch it disappear slowly, and breathe. No account, nothing saved.">
+<meta property="og:url" content="https://example.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rage Room — Relieve Anger, Stress &amp; Tension Headache">
+<meta name="twitter:description" content="Vent your anger and stress privately and watch the words lift off the page in slow motion. Free, no sign-up.">
+
+<!-- ================= STRUCTURED DATA (SEO) ================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Rage Room — Anger, Stress & Tension Release",
+  "url": "https://example.com/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "A private online venting space for anger, stress, and tension headache relief. Type anything, release it, and watch the words vanish slowly. No account and no data stored.",
+  "featureList": [
+    "Slow-motion text erasure for anger and stress release",
+    "No account or sign-up required",
+    "Nothing saved locally or sent to a server",
+    "Works offline after load"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does venting help release anger and stress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Writing out anger and stress gets frustrating thoughts out of your head instead of replaying them. Watching the text disappear slowly acts as a calming visual ritual for stress relief and anger release without storing anything or judging you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a tension headache and what causes tension headaches and stress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A tension headache is the most common type of headache, often described as a dull, aching pressure around the head. What causes tension headaches and stress usually involves muscle tension in the neck and scalp, built-up anger, screen time, poor posture, skipped meals, or holding frustration in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are common tension headache symptoms and stress signs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tension headache symptoms often include a tight band-like pressure around the forehead, a headache behind eyes, headache in back of head, headache on top of head, or headache on right side of head or left side. Stress and anger can tighten the jaw and shoulders as well."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How to relieve tension headache and how to relieve stress and anger?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "How to relieve tension headache and stress starts with reducing mental and physical tension: slow breathing, hydration, neck stretches, screen breaks, and writing out anger or stress in a private release box. If headaches are severe or frequent, consult a doctor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is anything I type saved on this website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Nothing is saved in localStorage, cookies, or on a server. Your angry or stressed words exist only on the page until you press release, and then they disappear slowly."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  /* ============================================================
+     RESET & FLUID TOKENS
+     ============================================================ */
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+  :root{
+    --bg:#070a10;
+    --surface:#0d121b;
+    --surface-2:#121926;
+    --border:rgba(255,255,255,.08);
+    --border-strong:rgba(255,255,255,.15);
+    --text:#eef2f8;
+    --muted:#8b97ac;
+    --accent:#7dd3fc;
+    --accent-2:#a78bfa;
+    --glow:rgba(125,211,252,.16);
+    --glow-2:rgba(167,139,250,.14);
+    --radius:clamp(14px,2vw,18px);
+    --radius-lg:clamp(20px,3vw,26px);
+    --maxw:1120px;
+    --nav-h:clamp(60px,8vw,70px);
+
+    /* Shared vent metrics: MUST stay identical for textarea, ghost, clones */
+    --vent-fs:clamp(15px,2.1vw,16.5px);
+    --vent-lh:1.72;
+    --vent-pad-y:clamp(16px,2.6vw,22px);
+    --vent-pad-x:clamp(14px,2.8vw,22px);
+    --vent-pad-b:10px;
+    --vent-h:clamp(190px,34svh,250px);
+
+    --gutter:clamp(14px,4vw,24px);
+  }
+
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+
+  body{
+    font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    min-height:100vh;
+    min-height:100dvh;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    padding-left:env(safe-area-inset-left);
+    padding-right:env(safe-area-inset-right);
+  }
+
+  body::before{
+    content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(60% 50% at 20% 0%, var(--glow), transparent 70%),
+      radial-gradient(55% 50% at 85% 10%, var(--glow-2), transparent 70%),
+      radial-gradient(60% 60% at 50% 110%, rgba(255,255,255,.03), transparent 70%);
+  }
+
+  ::selection{background:var(--accent);color:#04121c}
+
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+  img,svg,video,canvas{max-width:100%;height:auto;display:block}
+
+  /* Prevent long words/headings from breaking layout */
+  h1,h2,h3,h4,h5,p,summary,a,button,li{
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+  }
+  h1,h2,h3{hyphens:auto}
+
+  /* ============================================================
+     LAYOUT
+     ============================================================ */
+  .wrap{
+    width:100%;max-width:var(--maxw);margin:0 auto;
+    padding-left:var(--gutter);padding-right:var(--gutter);
+    position:relative;z-index:1;
+  }
+
+  .section{
+    padding:clamp(56px,8vw,88px) 0;
+    scroll-margin-top:var(--nav-h);
+  }
+
+  .section-head{
+    max-width:720px;
+    margin-bottom:clamp(28px,4.5vw,44px);
+  }
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;
+    font-size:clamp(10px,1.4vw,11.5px);font-weight:800;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:14px;
+  }
+  .eyebrow::before{content:'';width:22px;height:1px;background:var(--accent);opacity:.7;flex-shrink:0}
+
+  h2.title{
+    font-size:clamp(1.65rem,4.2vw,2.6rem);
+    font-weight:800;letter-spacing:-.03em;line-height:1.14;
+  }
+  .section-head p{
+    color:var(--muted);
+    font-size:clamp(.94rem,1.8vw,1.02rem);
+    margin-top:12px;max-width:62ch;
+  }
+
+  .grad{
+    background:linear-gradient(115deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+
+  /* ============================================================
+     NAV
+     ============================================================ */
+  .nav{
+    position:sticky;top:0;z-index:100;height:var(--nav-h);
+    display:flex;align-items:center;
+    background:rgba(7,10,16,.78);
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+    padding-top:env(safe-area-inset-top);
+    box-sizing:content-box;
+  }
+  .nav-inner{
+    width:100%;max-width:var(--maxw);margin:0 auto;
+    padding-left:var(--gutter);padding-right:var(--gutter);
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    min-width:0;
+  }
+
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    font-weight:800;letter-spacing:.06em;
+    font-size:clamp(12.5px,1.8vw,14.5px);
+    white-space:nowrap;cursor:pointer;min-width:0;
+  }
+  .logo-mark{
+    width:clamp(28px,4vw,32px);height:clamp(28px,4vw,32px);
+    border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    color:#04121c;font-size:clamp(13px,2vw,15px);font-weight:900;
+    box-shadow:0 0 22px var(--glow);flex-shrink:0;
+  }
+
+  .nav-links{display:flex;align-items:center;gap:clamp(12px,2vw,24px);min-width:0}
+  .nav-links a{
+    font-size:clamp(12px,1.5vw,13.5px);font-weight:600;color:var(--muted);
+    transition:color .2s ease;cursor:pointer;white-space:nowrap;
+  }
+  .nav-links a:hover{color:var(--text)}
+
+  .icon-btn{
+    width:clamp(34px,5vw,38px);height:clamp(34px,5vw,38px);
+    border-radius:11px;display:grid;place-items:center;flex-shrink:0;
+    background:var(--surface);border:1px solid var(--border);
+    color:var(--text);font-size:clamp(13px,2vw,15px);
+    transition:background .2s ease,border-color .2s ease,transform .12s ease,opacity .2s ease;
+  }
+  .icon-btn:hover{background:var(--surface-2);border-color:var(--border-strong);transform:translateY(-1px)}
+  .icon-btn:active{transform:scale(.94)}
+  .icon-btn.muted{opacity:.45}
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  .hero{
+    padding:clamp(44px,8vw,88px) 0 clamp(40px,6vw,72px);
+    text-align:center;overflow:hidden;
+    scroll-margin-top:var(--nav-h);
+  }
+  .hero .wrap{max-width:880px}
+
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:clamp(6px,1vw,8px) clamp(12px,2vw,16px);
+    border-radius:999px;
+    background:var(--surface);border:1px solid var(--border);
+    font-size:clamp(10.5px,1.5vw,12.5px);font-weight:600;color:var(--muted);
+    margin-bottom:clamp(18px,3vw,26px);
+    max-width:100%;line-height:1.35;
+    text-align:left;
+  }
+  .dot{
+    width:7px;height:7px;border-radius:50%;background:#34d399;flex-shrink:0;
+    box-shadow:0 0 0 0 rgba(52,211,153,.55);
+    animation:live 2.4s infinite;
+  }
+  @keyframes live{
+    0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}
+    70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}
+    100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}
+  }
+
+  .hero h1{
+    font-size:clamp(2rem,7.2vw,4.4rem);
+    font-weight:900;letter-spacing:-.045em;line-height:1.06;
+    margin-bottom:clamp(14px,2.4vw,20px);
+  }
+  .hero p.lead{
+    font-size:clamp(.94rem,2vw,1.14rem);
+    color:var(--muted);max-width:64ch;margin:0 auto clamp(22px,3.5vw,30px);
+  }
+
+  .hero-cta{
+    display:flex;align-items:center;justify-content:center;
+    gap:12px;flex-wrap:wrap;
+  }
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:50px;padding:12px clamp(18px,3vw,28px);
+    border-radius:14px;border:1px solid transparent;
+    font-size:clamp(13px,1.7vw,14.5px);font-weight:700;
+    letter-spacing:.01em;line-height:1.35;
+    text-align:center;cursor:pointer;
+    max-width:100%;
+    transition:transform .14s ease,filter .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;
+  }
+  .btn-primary{
+    color:#04121c;
+    background:linear-gradient(120deg,var(--accent),var(--accent-2));
+    box-shadow:0 12px 34px var(--glow);
+  }
+  .btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+  .btn-primary:active{transform:scale(.97)}
+  .btn-ghost{color:var(--text);background:var(--surface);border-color:var(--border)}
+  .btn-ghost:hover{background:var(--surface-2);border-color:var(--border-strong);transform:translateY(-2px)}
+  .btn-ghost:active{transform:scale(.97)}
+
+  .facts{
+    display:flex;align-items:center;justify-content:center;
+    gap:8px clamp(14px,2.5vw,30px);
+    flex-wrap:wrap;margin-top:clamp(26px,4vw,40px);
+    font-size:clamp(11.5px,1.6vw,13px);font-weight:600;color:var(--muted);
+  }
+  .facts span{display:inline-flex;align-items:center;gap:7px}
+  .facts span::before{content:'✓';color:var(--accent);font-weight:800}
+
+  /* ============================================================
+     RELEASE CARD
+     ============================================================ */
+  .release-card{
+    background:linear-gradient(180deg,var(--surface),var(--surface-2));
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    padding:clamp(14px,2.5vw,24px);
+    box-shadow:0 30px 80px rgba(0,0,0,.55);
+    transition:border-color .3s ease,box-shadow .3s ease;
+    width:100%;min-width:0;
+  }
+  .release-card:focus-within{
+    border-color:var(--accent);
+    box-shadow:0 0 0 4px var(--glow),0 30px 80px rgba(0,0,0,.55);
+  }
+
+  .card-top{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:8px 12px;padding-bottom:clamp(12px,2vw,16px);
+    margin-bottom:clamp(12px,2vw,16px);
+    border-bottom:1px solid var(--border);flex-wrap:wrap;
+  }
+  .card-label{
+    display:flex;align-items:center;gap:8px;
+    font-size:clamp(9.5px,1.3vw,11.5px);font-weight:800;
+    letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);line-height:1.35;
+  }
+
+  /* --- Stage: textarea + measured ghost overlay --- */
+  .stage{
+    position:relative;
+    border-radius:16px;
+    background:rgba(255,255,255,.025);
+    border:1px solid var(--border);
+    overflow:hidden;
+    height:var(--vent-h);
+    transition:border-color .3s ease,box-shadow .3s ease;
+  }
+  .stage.holding{border-color:var(--accent);box-shadow:0 0 0 4px var(--glow)}
+
+  textarea#vent,
+  .ghost,
+  .char{
+    font-family:inherit;
+    font-size:var(--vent-fs);
+    font-weight:400;
+    line-height:var(--vent-lh);
+    white-space:pre-wrap;
+    overflow-wrap:break-word;
+    word-break:normal;
+  }
+
+  textarea#vent{
+    display:block;width:100%;height:100%;
+    padding:var(--vent-pad-y) var(--vent-pad-x) var(--vent-pad-b);
+    border:0;outline:none;background:transparent;resize:none;
+    color:var(--text);
+    scrollbar-width:none;
+    transition:color .35s ease;
+    -webkit-appearance:none;
+    appearance:none;
+  }
+  textarea#vent::-webkit-scrollbar{display:none}
+  textarea#vent::placeholder{color:var(--muted);opacity:.65}
+  textarea#vent.nudge{animation:nudge .42s ease}
+  @keyframes nudge{
+    0%,100%{transform:translateX(0)}
+    20%{transform:translateX(-8px)}
+    40%{transform:translateX(7px)}
+    60%{transform:translateX(-5px)}
+    80%{transform:translateX(4px)}
+  }
+
+  /* Ghost: identical layout, holds real text for measuring, invisible */
+  .ghost{
+    position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none;
+    padding:var(--vent-pad-y) var(--vent-pad-x) var(--vent-pad-b);
+    color:transparent;
+  }
+
+  .clone-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+
+  .char{
+    position:absolute;
+    color:var(--text);
+    white-space:pre;
+    will-change:transform,opacity,filter;
+    transform-origin:center;
+  }
+  .char.erasing{animation:eraseChar 900ms cubic-bezier(.4,0,.2,1) both}
+  @keyframes eraseChar{
+    0%{opacity:1;transform:translateY(0) scale(1) rotate(0);filter:blur(0)}
+    55%{opacity:.5}
+    100%{opacity:0;transform:translateY(-22px) scale(.94) rotate(-2deg);filter:blur(7px)}
+  }
+  .char.reduced.erasing{animation-name:eraseFade}
+  @keyframes eraseFade{0%{opacity:1}100%{opacity:0}}
+
+  /* --- End state overlay --- */
+  .done{
+    position:absolute;inset:0;display:grid;place-items:center;
+    background:
+      radial-gradient(circle at 50% 38%, rgba(125,211,252,.10), transparent 62%),
+      rgba(7,10,16,.88);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    opacity:0;pointer-events:none;transition:opacity .55s ease;
+    padding:clamp(16px,3vw,24px);text-align:center;
+    overflow:auto;
+  }
+  .done.show{opacity:1;pointer-events:auto}
+
+  .done-inner{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:100%}
+  .orb{
+    width:clamp(64px,11vw,94px);height:clamp(64px,11vw,94px);
+    border-radius:50%;flex-shrink:0;
+    background:radial-gradient(circle at 34% 28%, #ffffff22, transparent 60%),
+               linear-gradient(135deg,var(--accent),var(--accent-2));
+    box-shadow:0 0 70px var(--glow), inset 0 0 26px rgba(255,255,255,.18);
+    animation:breathe 6.5s ease-in-out infinite;
+  }
+  @keyframes breathe{
+    0%,100%{transform:scale(.82);opacity:.72}
+    50%{transform:scale(1.07);opacity:1}
+  }
+  .done h3{font-size:clamp(1.15rem,3vw,1.45rem);font-weight:800;letter-spacing:-.02em}
+  .done p{font-size:clamp(12px,1.8vw,13.5px);color:var(--muted);max-width:38ch}
+
+  /* --- Controls --- */
+  .controls{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:12px;margin-top:clamp(12px,2vw,16px);flex-wrap:wrap;
+  }
+  .counter-wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .counter{font-size:clamp(11.5px,1.6vw,12.5px);color:var(--muted);font-variant-numeric:tabular-nums}
+  .link-btn{
+    background:none;border:0;padding:2px 4px;
+    font-size:clamp(11.5px,1.6vw,12.5px);font-weight:700;color:var(--muted);
+    border-bottom:1px dashed transparent;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .link-btn:hover{color:var(--accent);border-color:var(--accent)}
+  .link-btn[disabled]{opacity:.35;cursor:default}
+
+  .btn-release{
+    min-height:50px;min-width:min(230px,100%);
+    padding:12px clamp(18px,3vw,30px);
+    border:0;border-radius:14px;
+    font-size:clamp(12.5px,1.7vw,14px);font-weight:800;letter-spacing:.09em;
+    color:#04121c;line-height:1.35;
+    background:linear-gradient(120deg,var(--accent),var(--accent-2));
+    box-shadow:0 12px 34px var(--glow);
+    transition:transform .12s ease,filter .2s ease,opacity .2s ease,box-shadow .2s ease;
+  }
+  .btn-release:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.08)}
+  .btn-release:active:not(:disabled){transform:scale(.96)}
+  .btn-release:disabled{opacity:.32;cursor:not-allowed;box-shadow:none}
+
+  .status{
+    text-align:center;margin-top:clamp(12px,2vw,18px);min-height:22px;
+    font-size:clamp(12px,1.8vw,13.5px);color:var(--muted);
+    transition:color .3s ease;line-height:1.5;
+  }
+  .status.flash{color:var(--accent);font-weight:600}
+
+  /* ============================================================
+     STEPS / WHY / SEO CONTENT CARDS
+     ============================================================ */
+  .steps,.why-grid,.seo-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:clamp(14px,2vw,20px);
+  }
+  .step,.why-card,.seo-card{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    padding:clamp(20px,2.6vw,30px) clamp(18px,2.2vw,26px);
+    transition:border-color .25s ease,transform .25s ease;
+    min-width:0;
+  }
+  .step:hover,.why-card:hover,.seo-card:hover{
+    border-color:var(--border-strong);transform:translateY(-4px);
+  }
+
+  .step-num{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:clamp(10.5px,1.4vw,12.5px);font-weight:900;
+    letter-spacing:.1em;color:var(--accent);margin-bottom:14px;
+  }
+  .step-num::after{content:'';height:1px;width:26px;background:var(--accent);opacity:.5}
+  .step h3,.why-card h3,.seo-card h3{
+    font-size:clamp(1rem,2vw,1.14rem);font-weight:800;
+    letter-spacing:-.01em;margin-bottom:9px;
+  }
+  .step p,.why-card p,.seo-card p{
+    color:var(--muted);font-size:clamp(.86rem,1.6vw,.93rem);
+  }
+  .why-ico{
+    width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--glow),var(--glow-2));
+    border:1px solid var(--border);
+    font-size:19px;margin-bottom:14px;flex-shrink:0;
+  }
+
+  .seo-card ul{
+    color:var(--muted);font-size:clamp(.84rem,1.5vw,.91rem);
+    padding-left:18px;margin-top:10px;
+    display:flex;flex-direction:column;gap:6px;
+  }
+  .seo-card li::marker{color:var(--accent)}
+
+  .disclaimer{
+    margin-top:clamp(16px,2.5vw,22px);
+    padding:clamp(14px,2vw,16px) clamp(14px,2.2vw,20px);
+    border-radius:14px;
+    background:rgba(255,255,255,.025);border:1px solid var(--border);
+    font-size:clamp(11.5px,1.6vw,12.5px);color:var(--muted);
+    line-height:1.68;max-width:860px;
+  }
+  .disclaimer strong{color:var(--text)}
+
+  /* ============================================================
+     FAQ
+     ============================================================ */
+  .faq{display:flex;flex-direction:column;gap:10px;max-width:860px}
+  details.faq-item{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);overflow:hidden;
+    transition:border-color .25s ease;
+  }
+  details.faq-item[open]{border-color:var(--border-strong)}
+  details.faq-item summary{
+    list-style:none;cursor:pointer;
+    padding:clamp(14px,2.2vw,20px) clamp(16px,2.5vw,24px);
+    font-size:clamp(13px,2vw,15px);font-weight:700;line-height:1.45;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    transition:color .2s ease;
+  }
+  details.faq-item summary::-webkit-details-marker{display:none}
+  details.faq-item summary::after{
+    content:'+';font-size:20px;font-weight:400;color:var(--muted);
+    transition:transform .25s ease,color .25s ease;flex-shrink:0;
+  }
+  details.faq-item[open] summary::after{transform:rotate(45deg);color:var(--accent)}
+  details.faq-item summary:hover{color:var(--accent)}
+  .faq-body{
+    padding:0 clamp(16px,2.5vw,24px) clamp(16px,2.5vw,22px);
+    color:var(--muted);font-size:clamp(12.5px,1.8vw,14.5px);line-height:1.72;
+  }
+
+  /* ============================================================
+     FOOTER
+     ============================================================ */
+  .footer{
+    border-top:1px solid var(--border);
+    padding:clamp(36px,5vw,52px) 0 clamp(28px,4vw,40px);
+    margin-top:clamp(16px,3vw,30px);
+    padding-bottom:calc(clamp(28px,4vw,40px) + env(safe-area-inset-bottom));
+  }
+  .footer-inner{
+    display:flex;align-items:flex-start;justify-content:space-between;
+    gap:clamp(24px,4vw,32px);flex-wrap:wrap;
+  }
+  .footer-brand{max-width:340px;min-width:0}
+  .footer-brand .logo{margin-bottom:12px}
+  .footer-brand p{
+    font-size:clamp(12px,1.6vw,13px);color:var(--muted);line-height:1.68;
+  }
+  .footer-links{
+    display:flex;gap:clamp(24px,4vw,44px);flex-wrap:wrap;
+  }
+  .footer-col h5{
+    font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:12px;
+  }
+  .footer-col a{
+    display:block;font-size:clamp(12.5px,1.7vw,13.5px);
+    padding:5px 0;opacity:.82;cursor:pointer;
+    transition:opacity .2s ease,color .2s ease;
+  }
+  .footer-col a:hover{opacity:1;color:var(--accent)}
+  .footer-bottom{
+    margin-top:clamp(24px,3.5vw,38px);
+    padding-top:clamp(16px,2.5vw,22px);
+    border-top:1px solid var(--border);
+    display:flex;align-items:center;justify-content:space-between;
+    gap:10px 16px;flex-wrap:wrap;
+    font-size:clamp(11px,1.5vw,12px);color:var(--muted);
+  }
+
+  /* ============================================================
+     REVEAL
+     ============================================================ */
+  .reveal{
+    opacity:0;transform:translateY(20px);
+    transition:opacity .7s ease,transform .7s cubic-bezier(.17,.67,.35,1);
+  }
+  .reveal.in{opacity:1;transform:none}
+
+  /* ============================================================
+     RESPONSIVE BREAKPOINTS
+     ============================================================ */
+  @media (max-width:960px){
+    .steps,.why-grid,.seo-grid{grid-template-columns:1fr}
+    .step,.why-card,.seo-card{padding:22px 20px}
+  }
+
+  @media (max-width:860px){
+    .nav-links{display:none}
+  }
+
+  @media (max-width:640px){
+    .hero-cta{flex-direction:column;align-items:stretch}
+    .hero-cta .btn{width:100%;max-width:100%}
+
+    .facts{gap:8px 16px}
+    .facts span{font-size:12px}
+
+    .card-top{align-items:flex-start}
+    .card-label{letter-spacing:.1em}
+
+    .controls{flex-direction:column;align-items:stretch}
+    .counter-wrap{justify-content:space-between}
+    .btn-release{width:100%;min-width:0}
+
+    .done-inner{gap:10px}
+    .done p{max-width:32ch}
+
+    .footer-inner{flex-direction:column;gap:26px}
+    .footer-links{width:100%;justify-content:space-between;gap:20px}
+    .footer-col{min-width:90px}
+    .footer-bottom{justify-content:center;text-align:center}
+  }
+
+  @media (max-width:420px){
+    :root{
+      --gutter:14px;
+      --vent-fs:15px;
+      --vent-pad-x:12px;
+      --vent-pad-y:14px;
+      --vent-h:clamp(180px,32svh,230px);
+    }
+    .logo span:last-child{font-size:12.5px;letter-spacing:.04em}
+    .badge{border-radius:14px}
+    .card-label{font-size:9.5px}
+    .footer-links{gap:16px}
+    .footer-col h5{margin-bottom:8px}
+    .done .btn{padding:10px 16px;font-size:12.5px}
+  }
+
+  @media (max-width:340px){
+    :root{--vent-fs:14.5px}
+    .hero h1{font-size:1.9rem}
+    .logo span:last-child{display:none}
+  }
+
+  /* Landscape phones: keep the box comfortable but visible */
+  @media (max-height:520px) and (orientation:landscape){
+    :root{--vent-h:clamp(150px,42vh,200px)}
+    .hero{padding:36px 0 32px}
+    .section{padding:44px 0}
+    .nav{height:56px}
+  }
+
+  /* Very wide screens */
+  @media (min-width:1400px){
+    :root{--maxw:1180px}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{
+      animation-duration:.01ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:.01ms !important;
+    }
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="#top" data-scroll="top">
+      <span class="logo-mark">R</span>
+      <span>RAGE ROOM</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#release" data-scroll="release">Release Box</a>
+      <a href="#tension" data-scroll="tension">Anger, Stress &amp; Tension</a>
+      <a href="#how" data-scroll="how">How It Works</a>
+      <a href="#why" data-scroll="why">Why It Helps</a>
+      <a href="#faq" data-scroll="faq">FAQ</a>
+    </div>
+
+    <button class="icon-btn" id="soundBtn" title="Sound on" aria-pressed="true" aria-label="Toggle sound">🔊</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="badge">
+      <span class="dot"></span>
+      No account · Nothing saved · Your secret lair for anger &amp; stress
+    </div>
+
+    <h1>Anger or stress building?<br><span class="grad">Type it. Let it go.</span></h1>
+
+    <p class="lead">
+      Wondering <strong>what causes tension headaches</strong>, <strong>how to relieve stress</strong>,
+      or why <strong>anger</strong> keeps looping in your head? Held-in stress, anger, and frustration
+      are major <strong>tension headache</strong> triggers. Write whatever is on your mind in this private
+      release box, press one button, and watch every word lift off the page and vanish in slow motion.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#release" class="btn btn-primary" data-scroll="release">Open the release box →</a>
+      <a href="#tension" class="btn btn-ghost" data-scroll="tension">Anger, stress &amp; headache relief guide</a>
+    </div>
+
+    <div class="facts">
+      <span>No sign-up</span>
+      <span>No history kept</span>
+      <span>Works offline</span>
+      <span>Free anger &amp; stress relief</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= RELEASE BOX ================= -->
+  <section class="section" id="release">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Private anger &amp; stress release</span>
+        <h2 class="title">Say it. Then watch it go.</h2>
+        <p>
+          Use this space when <strong>anger</strong> is high, when <strong>stress</strong> is building,
+          or when a tension headache is creeping in. Release anger and stress safely — nothing is stored or sent.
+        </p>
+      </div>
+
+      <div class="release-card reveal" id="card">
+        <div class="card-top">
+          <div class="card-label"><span class="dot"></span> Secret lair · nothing leaves this page</div>
+          <div class="card-label">Ctrl + Enter to release</div>
+        </div>
+
+        <div class="stage" id="stage">
+          <textarea id="vent" maxlength="1200" spellcheck="false" autocomplete="off"
+            aria-label="Write whatever is causing your anger, stress, or tension frustration"
+            placeholder="Start typing…"></textarea>
+
+          <div class="ghost" id="ghost" aria-hidden="true"></div>
+          <div class="clone-layer" id="cloneLayer" aria-hidden="true"></div>
+
+          <div class="done" id="done" role="dialog" aria-label="Release complete">
+            <div class="done-inner">
+              <div class="orb"></div>
+              <h3>It's gone.</h3>
+              <p>Let the anger and stress settle. Unclench your jaw, drop your shoulders, and breathe in… breathe out.</p>
+              <button class="btn btn-ghost" id="againBtn" type="button">Let something else out</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="counter-wrap">
+            <span class="counter" id="counter">0 / 1200</span>
+            <button class="link-btn" id="clearBtn" type="button" disabled>Clear</button>
+          </div>
+          <button class="btn-release" id="releaseBtn" type="button" disabled>LET IT GO</button>
+        </div>
+
+        <p class="status" id="status" role="status" aria-live="polite">
+          Nothing you type — anger, stress, or rants — is saved, sent, or seen by anyone.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TENSION & HEADACHE SEO SECTION ================= -->
+  <section class="section" id="tension">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Understanding anger, stress &amp; pressure</span>
+        <h2 class="title">Anger &amp; stress relief plus tension headache help</h2>
+        <p>
+          Learning <strong>what is a tension headache</strong>, recognizing <strong>tension headache symptoms</strong>,
+          and knowing <strong>how to relieve tension headache</strong> and <strong>stress</strong> starts with noticing
+          where <strong>anger</strong> and tension settle in your body and mind.
+        </p>
+      </div>
+
+      <div class="seo-grid">
+        <article class="seo-card reveal">
+          <h3>What causes anger, stress &amp; tension headaches?</h3>
+          <p>
+            A <strong>tension headache</strong> is usually a dull, tightening pressure that wraps around the head.
+            Common <strong>headache causes</strong> and <strong>stress</strong> triggers include mental overload,
+            suppressed <strong>anger</strong>, long screen sessions, poor posture, and dehydration.
+          </p>
+          <ul>
+            <li><strong>Tension headache symptoms:</strong> tight band around the forehead</li>
+            <li><strong>Headache behind eyes</strong> from screen or stress strain</li>
+            <li><strong>Headache in back of head</strong> or neck from shoulder tension</li>
+            <li><strong>Headache on top of head</strong>, right side, or left side</li>
+          </ul>
+        </article>
+
+        <article class="seo-card reveal">
+          <h3>How to relieve tension headache, anger &amp; stress</h3>
+          <p>
+            When people search <strong>how to relieve stress</strong>, <strong>how to get rid of a tension headache</strong>,
+            or <strong>how to stop a headache</strong>, the basics matter: water, a screen break, slow breathing,
+            and getting the <strong>anger</strong> or <strong>stress</strong> out of your head.
+          </p>
+          <ul>
+            <li><strong>How to deal with tension headaches:</strong> write down the trigger instead of replaying it</li>
+            <li><strong>Anger relief &amp; stress management:</strong> drop your shoulders and unclench your jaw</li>
+            <li>Use the release box above as a 10-second <strong>stress</strong> reset</li>
+            <li>Step away from bright screens, hydrate, and breathe slowly</li>
+          </ul>
+        </article>
+
+        <article class="seo-card reveal">
+          <h3>Why did I wake up with stress or a headache?</h3>
+          <p>
+            If you are asking <strong>why did I wake up with a headache</strong> or <strong>why do I have a headache</strong>
+            after an angry or stressful day, sleep posture, jaw clenching, dehydration, and carried-over
+            <strong>stress and anger</strong> are common factors.
+          </p>
+          <ul>
+            <li>Your <strong>secret lair</strong> is here for a quiet brain-dump before bed or work</li>
+            <li>Recent <strong>tension headaches research news</strong> and <strong>tension headaches study</strong> findings highlight stress and anger management, posture, and sleep routines</li>
+            <li>Always treat sudden or severe pain as a medical matter</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="disclaimer reveal">
+        <strong>Health note:</strong> This page is a private <strong>anger</strong>, <strong>stress</strong>, and tension release tool, not medical advice.
+        Terms like <em>sinus headache</em>, <em>thunderclap headache</em>, <em>cluster headache</em>,
+        <em>cervicogenic headache</em>, <em>hypertension headache</em>, or <em>tension pneumothorax</em> refer to distinct medical conditions.
+        If you experience a sudden severe headache, vision changes, weakness, fever, or persistent pain, please consult a qualified doctor.
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Three calm steps</span>
+        <h2 class="title">How this anger &amp; stress release room works</h2>
+        <p>No forms, no email, no password. A private box, one button, and a slow goodbye to anger, stress, and tension.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">STEP 01</div>
+          <h3>Write your anger or stress out</h3>
+          <p>
+            Type the message you would never send, the reason your head feels tight, or whatever
+            <strong>stress</strong> and <strong>anger</strong> is sitting on your chest right now.
+          </p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">STEP 02</div>
+          <h3>Release it</h3>
+          <p>
+            Press <strong>LET IT GO</strong>. The words hold for a moment, then begin to lift away
+            one character at a time — from the end back to the start.
+          </p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">STEP 03</div>
+          <h3>Watch it vanish</h3>
+          <p>
+            Each letter blurs, rises, and fades until the box is empty again. A quiet visual ritual
+            to help you let <strong>anger</strong> and <strong>stress</strong> leave.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY ================= -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why it helps</span>
+        <h2 class="title">A small ritual for anger, stress &amp; tension headache relief</h2>
+        <p>Writing something down gets anger and stress out of your head. Watching it leave gives your nervous system a cue to settle.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-ico">🔒</div>
+          <h3>Your secret lair</h3>
+          <p>
+            Nothing is written to localStorage, cookies, or any server. Refresh the page and
+            it never existed — so you can be completely honest about your <strong>anger</strong> and <strong>stress</strong>.
+          </p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-ico">🌬️</div>
+          <h3>A slow goodbye</h3>
+          <p>
+            Instant deletion feels like a glitch. A slow, visible erasure feels intentional —
+            you watch the <strong>anger</strong> and <strong>stress</strong> lift and disappear, then take a slower breath.
+          </p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-ico">🫧</div>
+          <h3>Built for high anger &amp; stress</h3>
+          <p>
+            When <strong>high tension</strong>, <strong>anger</strong>, or <strong>stress</strong> builds up,
+            one button and one clean page can help you close the loop and move on with your day.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Good to know</span>
+        <h2 class="title">Anger, stress, tension &amp; privacy questions answered</h2>
+        <p>Answers to the most common questions about anger, stress, tension headaches, and how this page protects your privacy.</p>
+      </div>
+
+      <div class="faq reveal">
+        <details class="faq-item">
+          <summary>How does venting help release anger and stress?</summary>
+          <div class="faq-body">
+            Writing out <strong>anger</strong> and <strong>stress</strong> gets frustrating thoughts out of your head instead of replaying them.
+            Watching the text disappear slowly acts as a calming visual ritual for <strong>anger relief</strong> and
+            <strong>stress relief</strong> — with nothing stored and no one reading.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What is a tension headache and what causes tension headaches and stress?</summary>
+          <div class="faq-body">
+            A tension headache is a common headache often felt as a dull, tightening band of pressure around the head.
+            What causes tension headaches and <strong>stress</strong> usually includes muscle tension in the neck and scalp,
+            held-in <strong>anger</strong>, long screen time, poor posture, dehydration, or holding frustration in.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What are the most common tension headache symptoms and stress signs?</summary>
+          <div class="faq-body">
+            Tension headache symptoms commonly include pressure around the forehead, a headache behind eyes,
+            a headache in the back of head or neck, a headache on top of head, or pain on the right side of the head
+            or left side. <strong>Stress</strong> and <strong>anger</strong> can also tighten the jaw and shoulders.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How to relieve tension headache, anger, and stress?</summary>
+          <div class="faq-body">
+            Learning <strong>how to relieve tension headache</strong> and <strong>how to relieve stress</strong> often starts with basics:
+            drink water, take a screen break, relax your jaw and shoulders, breathe slowly, and release mental tension by writing
+            out <strong>anger</strong> or <strong>stress</strong>. For persistent headaches, consult a healthcare professional.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Why do I have a headache, or why did I wake up with a headache?</summary>
+          <div class="faq-body">
+            Why you have a headache or why you wake up with a headache can be linked to <strong>stress</strong> and <strong>anger</strong>
+            carried from the day before, jaw clenching, sleep posture, eye strain, or dehydration. A quiet brain-dump in the release box
+            before bed can be a helpful evening wind-down habit.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Why does the text disappear slowly?</summary>
+          <div class="faq-body">
+            Watching something leave slowly is more calming than having it vanish instantly. The words hold for a moment,
+            then each character lifts, blurs, and fades from the last letter back to the first — a small, visible goodbye to
+            <strong>anger</strong> and <strong>stress</strong>.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is anything I type saved on this website?</summary>
+          <div class="faq-body">
+            No. There is no localStorage, no cookies, no session history, no analytics, and no server call.
+            Everything you type about your <strong>anger</strong>, <strong>stress</strong>, or tension stays on the page while you are looking at it
+            and is gone when you refresh.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do I need an account or sign-up?</summary>
+          <div class="faq-body">
+            No. There is no sign-up and no sign-in. The whole <strong>anger</strong> and <strong>stress</strong> release tool runs instantly in your browser.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Does this replace a doctor for sinus, cluster, thunderclap, or cervicogenic headaches?</summary>
+          <div class="faq-body">
+            No. This page is only a <strong>stress</strong>, <strong>anger</strong>, and tension release ritual. Conditions such as sinus headache,
+            thunderclap headache, cluster headache, cervicogenic headache, or hypertension headache need proper medical evaluation.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#top" data-scroll="top">
+          <span class="logo-mark">R</span>
+          <span>RAGE ROOM</span>
+        </a>
+        <p>
+          A private, local-first space for <strong>anger</strong>, <strong>stress</strong>, and tension release.
+          Type it, watch it leave, breathe. No account, no tracking, no history — ever.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#release" data-scroll="release">The release box</a>
+          <a href="#tension" data-scroll="tension">Anger, stress &amp; headaches</a>
+          <a href="#how" data-scroll="how">How it works</a>
+          <a href="#why" data-scroll="why">Why it helps</a>
+        </div>
+        <div class="footer-col">
+          <h5>Learn</h5>
+          <a href="#faq" data-scroll="faq">FAQ</a>
+          <a href="#tension" data-scroll="tension">Anger &amp; stress relief</a>
+          <a href="#top" data-scroll="top">Back to top</a>
+        </div>
+        <div class="footer-col">
+          <h5>Privacy</h5>
+          <a href="#faq" data-scroll="faq">What we store (nothing)</a>
+          <a href="#faq" data-scroll="faq">Offline support</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Rage Room. Built for anger, stress &amp; tension release, not for data.</span>
+      <span>100% client-side · 0 bytes sent</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ============================================================
+     CONFIG
+     ============================================================ */
+  const MAX_CHARS   = 1200;
+  const HOLD_MS     = 1500;
+  const ERASE_MS    = 900;
+  const MAX_TOTAL   = 5200;
+  const DONE_MS     = 5000;
+
+  const REDUCED = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const PLACEHOLDERS = [
+    'Start typing… let the anger and stress out.',
+    'What is causing your stress, anger, or tension headache today? Write it here.',
+    'Type literally anything. Swear. Rant. Nobody is reading.',
+    'Write the message you will never send.',
+    'Your secret lair for anger & stress. No memory, no judgement.'
+  ];
+
+  /* ============================================================
+     DOM
+     ============================================================ */
+  const el = {
+    card:        document.getElementById('card'),
+    stage:       document.getElementById('stage'),
+    vent:        document.getElementById('vent'),
+    ghost:       document.getElementById('ghost'),
+    cloneLayer:  document.getElementById('cloneLayer'),
+    done:        document.getElementById('done'),
+    againBtn:    document.getElementById('againBtn'),
+    counter:     document.getElementById('counter'),
+    clearBtn:    document.getElementById('clearBtn'),
+    releaseBtn:  document.getElementById('releaseBtn'),
+    status:      document.getElementById('status'),
+    soundBtn:    document.getElementById('soundBtn'),
+    year:        document.getElementById('year')
+  };
+
+  /* ============================================================
+     STATE
+     ============================================================ */
+  let phase    = 'idle';
+  let soundOn  = true;
+  let timers   = [];
+  let resizeDebounce = null;
+
+  /* ============================================================
+     HELPERS
+     ============================================================ */
+  function later(fn, ms) {
+    const id = setTimeout(fn, ms);
+    timers.push(id);
+    return id;
+  }
+
+  function clearTimers() {
+    timers.forEach(clearTimeout);
+    timers = [];
+  }
+
+  function setStatus(msg, flash) {
+    el.status.textContent = msg;
+    el.status.classList.toggle('flash', !!flash);
+  }
+
+  function updateCounter() {
+    const len = el.vent.value.length;
+    el.counter.textContent = len + ' / ' + MAX_CHARS;
+    el.clearBtn.disabled = (phase !== 'idle' || len === 0);
+    if (phase === 'idle') {
+      el.releaseBtn.disabled = el.vent.value.trim().length === 0;
+    }
+  }
+
+  function nudge() {
+    el.vent.classList.remove('nudge');
+    void el.vent.offsetWidth;
+    el.vent.classList.add('nudge');
+    setStatus('Type something first — even one angry or stressed word helps.');
+    setTimeout(function () { el.vent.classList.remove('nudge'); }, 460);
+  }
+
+  function navHeight() {
+    const nav = document.querySelector('.nav');
+    return nav ? nav.getBoundingClientRect().height : 70;
+  }
+
+  /* ============================================================
+     SMOOTH SCROLL FOR ALL IN-PAGE LINKS
+     ============================================================ */
+  function scrollToId(id) {
+    if (!id) return;
+
+    if (id === 'top') {
+      window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
+      revealInView();
+      return;
+    }
+
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    const rect = target.getBoundingClientRect();
+    const top = rect.top + window.pageYOffset - navHeight() - 8;
+
+    window.scrollTo({
+      top: Math.max(0, top),
+      behavior: REDUCED ? 'auto' : 'smooth'
+    });
+
+    target.querySelectorAll('.reveal').forEach(function (n) {
+      n.classList.add('in');
+    });
+  }
+
+  function revealInView() {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    document.querySelectorAll('.reveal:not(.in)').forEach(function (n) {
+      const r = n.getBoundingClientRect();
+      if (r.top < vh * 0.92 && r.bottom > 0) n.classList.add('in');
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    const trigger = e.target.closest('[data-scroll], a[href^="#"]');
+    if (!trigger) return;
+
+    const targetId =
+      trigger.getAttribute('data-scroll') ||
+      (trigger.getAttribute('href') || '').replace('#', '');
+
+    if (!targetId) return;
+
+    if (targetId !== 'top' && !document.getElementById(targetId)) {
+      e.preventDefault();
+      return;
+    }
+
+    e.preventDefault();
+    scrollToId(targetId);
+
+    try {
+      history.replaceState(null, '', '#' + targetId);
+    } catch (err) { /* file:// may block */ }
+  });
+
+  function handleInitialHash() {
+    const hash = (window.location.hash || '').replace('#', '');
+    if (!hash) return;
+    setTimeout(function () {
+      if (hash === 'top' || document.getElementById(hash)) {
+        scrollToId(hash);
+      }
+    }, 60);
+  }
+
+  /* ============================================================
+     SOUND — synthesised, no files
+     ============================================================ */
+  let actx = null;
+
+  function ensureAudio() {
+    if (!actx) {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return null;
+      actx = new Ctx();
+    }
+    if (actx.state === 'suspended') actx.resume();
+    return actx;
+  }
+
+  function chime() {
+    if (!soundOn) return;
+    const ctx = ensureAudio();
+    if (!ctx) return;
+
+    const t = ctx.currentTime;
+    const notes = [523.25, 659.25, 783.99];
+
+    notes.forEach(function (freq, i) {
+      const osc = ctx.createOscillator();
+      osc.type = 'sine';
+      osc.frequency.value = freq;
+
+      const gain = ctx.createGain();
+      const start = t + i * 0.13;
+
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(0.05, start + 0.06);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + 1.25);
+
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(start);
+      osc.stop(start + 1.3);
+    });
+  }
+
+  function updateSoundBtn() {
+    el.soundBtn.textContent = soundOn ? '🔊' : '🔇';
+    el.soundBtn.title = soundOn ? 'Sound on' : 'Sound off';
+    el.soundBtn.setAttribute('aria-pressed', String(soundOn));
+    el.soundBtn.classList.toggle('muted', !soundOn);
+  }
+
+  el.soundBtn.addEventListener('click', function () {
+    soundOn = !soundOn;
+    if (soundOn) ensureAudio();
+    updateSoundBtn();
+    setStatus(soundOn ? 'Sound on.' : 'Sound off.');
+  });
+
+  /* ============================================================
+     MEASURE & CLONE — exact glyph positions via Range
+     Uses shared CSS vars so textarea + ghost stay identical
+     across every viewport size.
+     ============================================================ */
+  function buildClones(text) {
+    const ghost = el.ghost;
+    const layer = el.cloneLayer;
+
+    ghost.style.transition = 'none';
+    ghost.style.opacity = '1';
+    ghost.textContent = '';
+    layer.innerHTML = '';
+
+    const node = document.createTextNode(text);
+    ghost.appendChild(node);
+
+    const ghostRect = ghost.getBoundingClientRect();
+    const range = document.createRange();
+    const fragment = document.createDocumentFragment();
+    const spans = [];
+
+    let i = 0;
+    const len = text.length;
+
+    while (i < len) {
+      const cp = text.codePointAt(i);
+      const size = cp > 0xFFFF ? 2 : 1;
+      const ch = text.substr(i, size);
+
+      if (!/\s/.test(ch)) {
+        range.setStart(node, i);
+        range.setEnd(node, i + size);
+
+        const rect = range.getBoundingClientRect();
+        if (rect.width > 0 || rect.height > 0) {
+          const span = document.createElement('span');
+          span.className = 'char' + (REDUCED ? ' reduced' : '');
+          span.textContent = ch;
+          span.style.left = (rect.left - ghostRect.left) + 'px';
+          span.style.top  = (rect.top  - ghostRect.top)  + 'px';
+          fragment.appendChild(span);
+          spans.push(span);
+        }
+      }
+
+      i += size;
+    }
+
+    layer.appendChild(fragment);
+    return { spans: spans, count: spans.length };
+  }
+
+  /* ============================================================
+     ERASE
+     ============================================================ */
+  function startErase(built) {
+    phase = 'erasing';
+    setStatus('Releasing… slowly. Watch the anger and stress go.');
+
+    const n = built.count;
+    if (!n) { finish(); return; }
+
+    const step = Math.min(70, MAX_TOTAL / n);
+
+    built.spans.forEach(function (span, idx) {
+      const delay = (n - 1 - idx) * step;
+      span.style.animationDelay = delay + 'ms';
+      span.classList.add('erasing');
+    });
+
+    const total = (n - 1) * step + ERASE_MS;
+    later(finish, total + 160);
+  }
+
+  function finish() {
+    if (phase === 'done' || phase === 'idle') return;
+    phase = 'done';
+
+    el.ghost.style.transition = 'opacity .45s ease';
+    el.ghost.style.opacity = '0';
+
+    later(function () {
+      resetStage();
+      el.done.classList.add('show');
+      setStatus('Gone. Let the stress and anger settle — breathe.', true);
+      later(function () { dismissDone(false); }, DONE_MS);
+    }, 470);
+  }
+
+  /* ============================================================
+     RESET
+     ============================================================ */
+  function resetStage() {
+    clearTimers();
+
+    el.ghost.style.transition = 'none';
+    el.ghost.style.opacity = '1';
+    el.ghost.textContent = '';
+    el.cloneLayer.innerHTML = '';
+
+    el.vent.value = '';
+    el.vent.style.color = '';
+    el.vent.readOnly = false;
+    el.vent.scrollTop = 0;
+
+    el.stage.classList.remove('holding');
+    updateCounter();
+    el.releaseBtn.disabled = true;
+  }
+
+  function dismissDone(focusBox) {
+    el.done.classList.remove('show');
+    if (phase === 'done') phase = 'idle';
+    updateCounter();
+    if (focusBox) el.vent.focus();
+  }
+
+  /* ============================================================
+     MAIN ACTION
+     ============================================================ */
+  function release() {
+    if (phase !== 'idle') return;
+
+    const text = el.vent.value;
+    if (!text.trim()) { nudge(); return; }
+
+    phase = 'holding';
+
+    el.releaseBtn.disabled = true;
+    el.clearBtn.disabled = true;
+    el.vent.readOnly = true;
+    el.vent.scrollTop = 0;
+    el.vent.blur();
+    el.stage.classList.add('holding');
+
+    setStatus('Letting go of anger and stress…', true);
+    chime();
+
+    const built = buildClones(text);
+
+    el.vent.style.color = 'transparent';
+
+    if (!built.count) {
+      later(finish, HOLD_MS);
+      return;
+    }
+
+    later(function () { startErase(built); }, HOLD_MS);
+  }
+
+  /* ============================================================
+     RESPONSIVE SAFETY — if viewport changes mid-erasure,
+     the measured glyph positions would no longer match.
+     Finish cleanly instead of misaligning.
+     ============================================================ */
+  window.addEventListener('resize', function () {
+    if (resizeDebounce) clearTimeout(resizeDebounce);
+
+    resizeDebounce = setTimeout(function () {
+      if (phase === 'holding' || phase === 'erasing') {
+        clearTimers();
+        finish();
+      }
+    }, 160);
+  }, { passive: true });
+
+  /* ============================================================
+     EVENTS
+     ============================================================ */
+  el.vent.addEventListener('input', function () {
+    if (phase === 'done') dismissDone(false);
+    updateCounter();
+  });
+
+  el.vent.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+      e.preventDefault();
+      if (!el.releaseBtn.disabled) release();
+    }
+  });
+
+  el.releaseBtn.addEventListener('click', release);
+
+  el.clearBtn.addEventListener('click', function () {
+    if (phase !== 'idle') return;
+    el.vent.value = '';
+    updateCounter();
+    el.vent.focus();
+    setStatus('Cleared.');
+  });
+
+  el.againBtn.addEventListener('click', function () {
+    dismissDone(true);
+  });
+
+  el.done.addEventListener('click', function (e) {
+    if (e.target === el.done) dismissDone(true);
+  });
+
+  /* ============================================================
+     REVEAL ON SCROLL
+     ============================================================ */
+  function setupReveal() {
+    const items = document.querySelectorAll('.reveal');
+
+    if (!('IntersectionObserver' in window) || REDUCED) {
+      items.forEach(function (n) { n.classList.add('in'); });
+      return;
+    }
+
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    items.forEach(function (n) { io.observe(n); });
+  }
+
+  /* ============================================================
+     INIT
+     ============================================================ */
+  function init() {
+    el.vent.placeholder = PLACEHOLDERS[Math.floor(Math.random() * PLACEHOLDERS.length)];
+    el.vent.setAttribute('maxlength', String(MAX_CHARS));
+
+    updateSoundBtn();
+    updateCounter();
+    setupReveal();
+
+    if (el.year) el.year.textContent = new Date().getFullYear();
+
+    handleInitialHash();
+
+    window.addEventListener('scroll', function () {
+      window.requestAnimationFrame(revealInView);
+    }, { passive: true });
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
