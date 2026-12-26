@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0818"/>
+      <stop offset="100%" stop-color="#141026"/>
+    </linearGradient>
+    <linearGradient id="fgGrad" x1="26" y1="24" x2="102" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square app background -->
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="124" height="124" rx="26" fill="none" stroke="rgba(167,139,250,0.35)" stroke-width="4"/>
+
+  <!-- Smooth whale/wave "R" curl -->
+  <path fill="url(#fgGrad)" fill-rule="evenodd"
+    d="M32 98
+       C24 82 26 56 42 38
+       C56 22 82 20 96 36
+       C107 49 102 68 85 75
+       C80 77 75 78 69 78
+       L58 78
+       C55 78 54 81.5 56.5 83.5
+       L68 93
+       C71 95.5 69 100 65 100
+       L42 100
+       C38 100 35 99.5 32 98 Z
+
+       M72 42
+       A11.5 11.5 0 1 0 72 65
+       A11.5 11.5 0 1 0 72 42 Z"/>
+
+  <!-- Rising breath / release drops (top-right) -->
+  <circle cx="102" cy="22" r="5.5" fill="#7dd3fc"/>
+  <circle cx="113" cy="34" r="3.5" fill="#a78bfa"/>
+  <path d="M88 36 C94 33 99 28 102 22" stroke="#7dd3fc" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>
